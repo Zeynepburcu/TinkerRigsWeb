@@ -1,0 +1,74 @@
+TINKER RIGS - RELEASE NOTES (first release) - all languages
+============================================================
+
+HOW TO USE IN PLAY CONSOLE:
+When you create a release (Production / Testing), paste the whole block below
+into the "Release notes" field. Play Console reads the <language-tag> markers
+and fills in each language automatically. Only languages you've added to your
+store listing will be kept. Max 500 characters per language (all are within).
+
+For future updates, just replace the text inside each tag with what changed.
+
+
+<en-US>
+Welcome to Tinker Rigs - our very first release! 🔧
+Snap parts together, press GO, and watch real physics bring your creations to life. Build cars, cranes and wacky machines, then see them roll, bounce and tumble.
+No ads, no sign-up, no data collected - just creative play for curious kids.
+Have fun building!
+</en-US>
+
+<tr-TR>
+Tinker Rigs'e hoş geldin - ilk sürümümüz! 🔧
+Parçaları birleştir, GO'ya bas ve gerçek fiziğin icatlarını nasıl hayata geçirdiğini izle. Arabalar, vinçler ve çılgın makineler yap; sonra yuvarlanmalarını, zıplamalarını ve takla atmalarını seyret.
+Reklam yok, kayıt yok, veri toplanmaz - meraklı çocuklar için yaratıcı oyun.
+İyi eğlenceler!
+</tr-TR>
+
+<de-DE>
+Willkommen bei Tinker Rigs - unsere allererste Version! 🔧
+Stecke Teile zusammen, drücke GO und sieh zu, wie echte Physik deine Kreationen zum Leben erweckt. Baue Autos, Kräne und verrückte Maschinen und schau, wie sie rollen, hüpfen und purzeln.
+Keine Werbung, keine Anmeldung, keine Datenerfassung - einfach kreatives Spielen für neugierige Kinder.
+Viel Spaß beim Bauen!
+</de-DE>
+
+<es-ES>
+¡Bienvenido a Tinker Rigs, nuestra primera versión! 🔧
+Une piezas, pulsa GO y mira cómo la física real da vida a tus creaciones. Construye coches, grúas y máquinas locas, y míralos rodar, rebotar y dar volteretas.
+Sin anuncios, sin registro, sin datos recopilados: solo juego creativo para niños curiosos.
+¡Diviértete construyendo!
+</es-ES>
+
+<fr-FR>
+Bienvenue sur Tinker Rigs, notre toute première version ! 🔧
+Assemble des pièces, appuie sur GO et regarde la vraie physique donner vie à tes créations. Construis des voitures, des grues et des machines folles, puis regarde-les rouler, rebondir et culbuter.
+Sans publicité, sans inscription, sans collecte de données : juste du jeu créatif pour les enfants curieux.
+Amuse-toi bien !
+</fr-FR>
+
+<pt-BR>
+Bem-vindo ao Tinker Rigs - a nossa primeira versão! 🔧
+Encaixe peças, aperte GO e veja a física de verdade dar vida às suas criações. Monte carros, guindastes e máquinas malucas e veja-os rolar, quicar e capotar.
+Sem anúncios, sem cadastro, sem coleta de dados - só brincadeira criativa para crianças curiosas.
+Divirta-se construindo!
+</pt-BR>
+
+<it-IT>
+Benvenuto in Tinker Rigs, la nostra primissima versione! 🔧
+Unisci i pezzi, premi GO e guarda la vera fisica dare vita alle tue creazioni. Costruisci auto, gru e macchine folli, poi guardale rotolare, rimbalzare e ribaltarsi.
+Niente pubblicità, niente registrazione, nessun dato raccolto: solo gioco creativo per bambini curiosi.
+Buon divertimento!
+</it-IT>
+
+<ja-JP>
+Tinker Rigs へようこそ - 記念すべき最初のリリースです！🔧
+パーツをつなげて、GOを押して、本物の物理が作品に命を吹き込む様子を見てみよう。車やクレーン、へんてこマシンを作って、転がったり、跳ねたり、ひっくり返ったりするのを楽しもう。
+広告なし、登録なし、データ収集なし - 好奇心いっぱいの子どものための自由な遊びです。
+組み立てを楽しんでね！
+</ja-JP>
+
+<ko-KR>
+Tinker Rigs에 오신 것을 환영합니다 - 첫 번째 출시예요! 🔧
+부품을 연결하고 GO를 눌러 진짜 물리가 작품에 생명을 불어넣는 모습을 지켜보세요. 자동차, 크레인, 엉뚱한 기계를 만들고 굴러가고 튀어 오르고 넘어지는 모습을 즐겨보세요.
+광고 없음, 가입 없음, 데이터 수집 없음 - 호기심 많은 아이들을 위한 창의적인 놀이예요.
+즐겁게 만들어 보세요!
+</ko-KR>
