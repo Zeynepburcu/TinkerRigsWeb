@@ -1,0 +1,192 @@
+TINKER RIGS - STORE LISTING TRANSLATIONS (AI-generated)
+========================================================
+
+HOW TO USE IN PLAY CONSOLE:
+Store presence > Main store listing > Manage translations > Add translations.
+Add each language below, then paste the Title, Short description and Full
+description into that language's fields. The app name "Tinker Rigs" is kept
+as a brand name in every language.
+
+NOTE: These are AI translations. They read naturally, but for a published
+kids' app a quick native-speaker proofread of Turkish + your top 2 markets
+is worth it.
+
+
+--------------------------------------------------------
+ENGLISH (en-US) - source
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Build & Play
+
+SHORT:
+Snap parts together and watch them move! A physics building toy for kids.
+
+FULL:
+Build it. Run it. Watch it go! Tinker Rigs is a joyful physics playground
+where kids snap parts together and bring their creations to life. No winning,
+no losing, no rules - just the fun of building something, pressing GO, and
+watching real physics take over. Add wheels, blocks, beams, motors and
+boosters, then watch your contraption roll, bounce and tumble. No ads, no
+in-app purchases, no sign-up, no data collected, works offline. Pure creative
+STEM play you can trust.
+
+
+--------------------------------------------------------
+TURKISH (tr-TR)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Kur & Oyna
+
+SHORT:
+Parçaları birleştir ve hareket etmelerini izle! Çocuklar için fizik oyunu.
+
+FULL:
+Kur. Çalıştır. İzle! Tinker Rigs, çocukların parçaları birbirine ekleyip
+kendi icatlarını hayata geçirdiği neşeli bir fizik oyun alanıdır. Kazanmak
+yok, kaybetmek yok, kural yok - sadece bir şeyler inşa etmenin, GO'ya
+basmanın ve gerçek fiziğin devreye girişini izlemenin keyfi var. Tekerlekler,
+bloklar, kirişler, motorlar ve iticiler ekle; sonra makinenin yuvarlanmasını,
+zıplamasını ve takla atmasını izle. Reklam yok, uygulama içi satın alma yok,
+kayıt yok, veri toplanmaz, çevrimdışı çalışır. Güvenebileceğin, yaratıcı bir
+STEM oyunu.
+
+
+--------------------------------------------------------
+GERMAN (de-DE)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Bauen & Spielen
+
+SHORT:
+Teile zusammenstecken und beim Rollen zusehen! Ein Physik-Spielzeug für Kinder.
+
+FULL:
+Bauen. Starten. Zuschauen! Tinker Rigs ist ein fröhlicher Physik-Spielplatz,
+auf dem Kinder Teile zusammenstecken und ihre Kreationen zum Leben erwecken.
+Kein Gewinnen, kein Verlieren, keine Regeln - nur der Spaß am Bauen, am
+Drücken von GO und am Zuschauen, wie echte Physik übernimmt. Füge Räder,
+Blöcke, Balken, Motoren und Booster hinzu und sieh zu, wie deine Konstruktion
+rollt, hüpft und purzelt. Keine Werbung, keine In-App-Käufe, keine Anmeldung,
+keine Datenerfassung, funktioniert offline. Kreatives, sicheres MINT-Spielen
+zum Vertrauen.
+
+
+--------------------------------------------------------
+SPANISH (es-ES)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Construye y Juega
+
+SHORT:
+¡Une piezas y mira cómo se mueven! Un juguete de física para niños.
+
+FULL:
+¡Constrúyelo. Enciéndelo. Míralo andar! Tinker Rigs es un alegre parque de
+física donde los niños unen piezas y dan vida a sus creaciones. Sin ganar,
+sin perder, sin reglas: solo la diversión de construir algo, pulsar GO y ver
+cómo la física real toma el control. Añade ruedas, bloques, vigas, motores y
+propulsores, y mira cómo tu invento rueda, rebota y da volteretas. Sin
+anuncios, sin compras dentro de la app, sin registro, sin recopilación de
+datos y funciona sin conexión. Juego creativo STEM en el que puedes confiar.
+
+
+--------------------------------------------------------
+FRENCH (fr-FR)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs : Construis et Joue
+
+SHORT:
+Assemble des pièces et regarde-les bouger ! Un jouet de physique pour enfants.
+
+FULL:
+Construis. Lance. Regarde ! Tinker Rigs est un joyeux terrain de jeu physique
+où les enfants assemblent des pièces et donnent vie à leurs créations. Pas de
+victoire, pas de défaite, pas de règles - juste le plaisir de construire,
+d'appuyer sur GO et de regarder la vraie physique prendre le relais. Ajoute
+des roues, des blocs, des poutres, des moteurs et des propulseurs, puis
+regarde ta machine rouler, rebondir et culbuter. Sans publicité, sans achat
+intégré, sans inscription, sans collecte de données, fonctionne hors ligne.
+Un jeu STEM créatif en toute confiance.
+
+
+--------------------------------------------------------
+PORTUGUESE - BRAZIL (pt-BR)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Monte e Brinque
+
+SHORT:
+Encaixe peças e veja-as se mover! Um brinquedo de física para crianças.
+
+FULL:
+Monte. Ligue. Veja funcionar! Tinker Rigs é um divertido parque de física
+onde as crianças encaixam peças e dão vida às suas criações. Sem ganhar, sem
+perder, sem regras - só a diversão de construir algo, apertar GO e ver a
+física de verdade entrar em ação. Adicione rodas, blocos, vigas, motores e
+impulsionadores e veja sua engenhoca rolar, quicar e capotar. Sem anúncios,
+sem compras no app, sem cadastro, sem coleta de dados e funciona offline.
+Brincadeira criativa de STEM em que você pode confiar.
+
+
+--------------------------------------------------------
+ITALIAN (it-IT)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: Costruisci e Gioca
+
+SHORT:
+Unisci i pezzi e guardali muoversi! Un giocattolo di fisica per bambini.
+
+FULL:
+Costruisci. Avvia. Guarda! Tinker Rigs è un allegro parco giochi di fisica
+dove i bambini uniscono i pezzi e danno vita alle loro creazioni. Niente
+vittorie, niente sconfitte, niente regole - solo il divertimento di costruire
+qualcosa, premere GO e guardare la vera fisica prendere il comando. Aggiungi
+ruote, blocchi, travi, motori e propulsori, poi guarda la tua macchina
+rotolare, rimbalzare e ribaltarsi. Niente pubblicità, niente acquisti in-app,
+niente registrazione, nessuna raccolta di dati e funziona offline. Un gioco
+STEM creativo di cui fidarsi.
+
+
+--------------------------------------------------------
+JAPANESE (ja-JP)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: 組み立てて遊ぼう
+
+SHORT:
+パーツをつなげて動かそう！子ども向けの物理の組み立ておもちゃ。
+
+FULL:
+組み立てて、動かして、見てみよう！ Tinker Rigs は、子どもがパーツをつなげて
+自分の作品に命を吹き込む、楽しい物理の遊び場です。勝ち負けもルールもありません。
+ただ何かを作り、GOを押して、本物の物理が動き出すのを見るだけ。タイヤ、ブロック、
+ビーム、モーター、ブースターを付けて、マシンが転がったり、跳ねたり、ひっくり返ったり
+する様子を楽しもう。広告なし、アプリ内課金なし、登録なし、データ収集なし、
+オフラインでも遊べます。安心して楽しめる、創造的なSTEM遊びです。
+
+
+--------------------------------------------------------
+KOREAN (ko-KR)
+--------------------------------------------------------
+TITLE:
+Tinker Rigs: 만들고 놀기
+
+SHORT:
+부품을 연결하고 움직이는 모습을 보세요! 아이들을 위한 물리 조립 장난감.
+
+FULL:
+만들고. 실행하고. 지켜보세요! Tinker Rigs는 아이들이 부품을 연결해 자신만의
+작품에 생명을 불어넣는 즐거운 물리 놀이터입니다. 이기고 지는 것도, 규칙도 없어요 -
+무언가를 만들고, GO를 누르고, 진짜 물리가 작동하는 모습을 지켜보는 재미만 있습니다.
+바퀴, 블록, 빔, 모터, 부스터를 추가하고 당신의 기계가 굴러가고 튀어 오르고 넘어지는
+모습을 즐겨보세요. 광고 없음, 인앱 구매 없음, 가입 없음, 데이터 수집 없음,
+오프라인에서도 작동합니다. 믿고 즐기는 창의적인 STEM 놀이예요.
+
+
+--------------------------------------------------------
+PRIVACY POLICY NOTE
+--------------------------------------------------------
+Google Play accepts a single privacy-policy URL (it does not need to be
+translated). Your English policy at privacy.html is sufficient for all markets.
